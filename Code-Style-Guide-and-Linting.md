@@ -15,7 +15,7 @@ Properties should be at the top of a class's or struct's definition, with privat
 It is recommended to use `// MARK` style markers in classes to separate concerns in the following order. Ignore marks that are not used by your class.
 
 ```swift
-// MARK: - Properties
+// MARK: Properties
 // MARK: - Initialization
 // MARK: - View Lifecycle
 // MARK: - IBActions
@@ -31,7 +31,7 @@ It is recommended to use `// MARK` style markers in classes to separate concerns
 ///
 /// More description of what you should use this cool class for.
 class MyCoolClass {
-    // MARK: - Properties
+    // MARK: Properties
     var publicProperty: Type
     let publicReadonlyProperty: AnotherType
 
