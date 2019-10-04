@@ -8,7 +8,7 @@ To test localization, you can edit your currently active scheme, and in "Options
 
 ### 1. Add to `Strings.swift`
 
-Do not put `NSLocalizedString` instances directly into your code please. Instead, add the to `Strings.swift`. Check if there is already a section there where your strings fit in well, and if not add one. Sections should look like below. 
+Do not put `NSLocalizedString` instances directly into your code please. Instead, add the to `Strings.swift`. Check if there is already a section there where your strings fit in well, and if not add one. Sections should look like below. Don't forget the tableName parameter. 
 
 Localized Strings should use *keys* that describe a path to where they can be found, like `HomePanel.ContextMenu.OpenInNewTab`. Do *not* use "Open in New Tab" as a key!
 
@@ -16,8 +16,8 @@ Localized Strings should use *keys* that describe a path to where they can be fo
 
 // Home Panel Context Menu.
 extension Strings {
-    public static let OpenInNewTabContextMenuTitle = NSLocalizedString("HomePanel.ContextMenu.OpenInNewTab", comment: "The title for the Open in New Tab context menu action for sites in Home Panels")
-    public static let OpenInNewPrivateTabContextMenuTitle = NSLocalizedString("HomePanel.ContextMenu.OpenInNewPrivateTab", comment: "The title for the Open in New Private Tab context menu action for sites in Home Panels")
+    public static let OpenInNewTabContextMenuTitle = NSLocalizedString("HomePanel.ContextMenu.OpenInNewTab" tableName: "UserAgent", comment: "The title for the Open in New Tab context menu action for sites in Home Panels")
+    public static let OpenInNewPrivateTabContextMenuTitle = NSLocalizedString("HomePanel.ContextMenu.OpenInNewPrivateTab" tableName: "UserAgent", comment: "The title for the Open in New Private Tab context menu action for sites in Home Panels")
     // ...
 }
 ```
