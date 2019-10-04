@@ -22,5 +22,5 @@ extension Strings {
 }
 ```
 
-### 2. Add to `Localizable.strings`
+### 2. Add to `Useragent.strings`
 Add your keys and translations to `Localizable.strings`. If you don't speak all available languages, ask a coworker or create a ticket if no one is available. 
