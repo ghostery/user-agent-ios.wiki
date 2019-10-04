@@ -1,4 +1,6 @@
-Linting is happening automatically using swiftlint. The code style guide for this project is whatever swiftlint accepts, so `.swiftlint.yml` IS the style guide. However, there are some optional recommendations:
+Linting is happening automatically using swiftlint. The code style guide for this project is whatever swiftlint accepts, so `.swiftlint.yml` IS the style guide. Proposed changes to the style guide are basically PRs on `.swiftlint.yml`.
+
+However, there are some optional recommendations:
 
 ## Private and Public APIs of classes
 It is recommended to think about the public and private APIs of classes. Functions and properties that do not concern other entities should be marked `private` as much as possible. 
