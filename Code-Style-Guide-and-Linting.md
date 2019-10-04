@@ -2,6 +2,9 @@ Linting is happening automatically using swiftlint. The code style guide for thi
 
 However, there are some optional recommendations:
 
+## Documentation
+A sentence or two in Swift Doc format about what a public class or function should be used for is very much appreciated.
+
 ## Private and Public APIs of classes
 It is recommended to think about the public and private APIs of classes. Functions and properties that do not concern other entities should be marked `private` as much as possible. 
 
@@ -24,6 +27,9 @@ It is recommended to use `// MARK` style markers in classes to separate concerns
 ## Full Example:
 ```swift
 
+/// A cool class
+///
+/// More description of what you should use this cool class for.
 class MyCoolClass {
     // MARK: - Properties
     var publicProperty: Type
