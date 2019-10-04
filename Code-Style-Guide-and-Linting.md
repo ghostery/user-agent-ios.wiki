@@ -15,8 +15,8 @@ It is recommended to use `// MARK` style markers in classes to separate concerns
 // MARK: - Properties
 // MARK: - Initialization
 // MARK: - View Lifecycle
-// MARK: - Public API
 // MARK: - IBActions
+// MARK: - Public API
 // MARK: - Private API
 // MARK: - SomeProtocol
 ```
