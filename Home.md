@@ -11,4 +11,3 @@ Nightly builds are created automatically on Cliqz office infrastructure for secu
 
 Problems with VMs:
 * Installing `watchaman` from pipeline scripts fails - so it has to be installed manually on every new VM
-* New VMs have default Energy Saving settings which have to be manually changed - otherwise VM will go to sleep during build
