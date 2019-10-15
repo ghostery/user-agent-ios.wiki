@@ -11,3 +11,7 @@ Nightly builds are created automatically on Cliqz office infrastructure for secu
 
 Problems with VMs:
 * Installing `watchaman` from pipeline scripts fails - so it has to be installed manually on every new VM
+
+## Last sync with Firefox
+
+Version 3.0 synced on 2019-07-31 https://github.com/cliqz/user-agent-ios/commit/0c25ffc2a31e88a3278d7733f7e36a5b44e49e2b
