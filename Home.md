@@ -2,8 +2,8 @@ Welcome to the Cliqz User Agent iOS wiki!
 
 ## Features
 
-[Content Blocking](./features/content-blocking)
-[Anti Phishing](./features/anti-phishing)
+* [Content Blocking](./features/content-blocking)
+* [Anti Phishing](./features/anti-phishing)
 
 ## Continuous deployment
 
