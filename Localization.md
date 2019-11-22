@@ -25,8 +25,9 @@ public struct Strings {
     // MARK: - Search
     public struct Search {
         public struct ThirdPartyEngines {
-            public static let AddSuccess = NSLocalizedString("Search.ThirdPartyEngines.AddSuccess", comment: "The success message that appears after a user sucessfully adds a new search engine")
-            public static let AddTitle = NSLocalizedString("Search.ThirdPartyEngines.AddTitle", comment: "The title that asks the user to Add the search provider")
+            public static let AddSuccess = NSLocalizedString("Search.ThirdPartyEngines.AddSuccess", comment: "")
+            public static let AddTitle = NSLocalizedString("Search.ThirdPartyEngines.AddTitle", comment: "")
+        }
         // ...
     }
 
