@@ -25,8 +25,16 @@ public struct Strings {
     // MARK: - Search
     public struct Search {
         public struct ThirdPartyEngines {
-            public static let EngineAdded = NSLocalizedString("Search.ThirdPartyEngines.AddSuccess", comment: "The success message that appears after a user sucessfully adds a new search engine")
+            public static let AddSuccess = NSLocalizedString("Search.ThirdPartyEngines.AddSuccess", comment: "The success message that appears after a user sucessfully adds a new search engine")
             public static let AddTitle = NSLocalizedString("Search.ThirdPartyEngines.AddTitle", comment: "The title that asks the user to Add the search provider")
-    // ...
+        // ...
+    }
+
+    // MARK: - Bookmarks
+    public struct Bookmarks {
+        public static let Title = NSLocalizedString("Bookmarks.Title" comment: "The label for the title of a bookmark")
+    }
 }
 ```
+
+Note that **keys should be the same in both the strings file and in swift code**. That means that if the key in the strings file is `Search.ThirdPartyEngines.AddSuccess`, then I should be able to access it via Swift as `Strings.Search.ThirdPartyEngines.AddSuccess`.
