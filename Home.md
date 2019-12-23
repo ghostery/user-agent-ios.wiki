@@ -14,4 +14,4 @@ Problems with VMs:
 
 ## Last sync with Firefox
 
-Version 3.1.0 synced on 2019-11-21 https://github.com/mozilla-mobile/firefox-ios/commit/89e05c56109f0c04511ca7876cb1179a10dce5f9
+Version 3.2.0 synced on 2019-12-20 https://github.com/mozilla-mobile/firefox-ios/commit/da6251e9e4a4151b47ea4aef48138c7dda61dacd
