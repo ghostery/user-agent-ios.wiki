@@ -14,4 +14,4 @@ Problems with VMs:
 
 ## Last sync with Firefox
 
-Version 3.3.0 synced on 2020-02-03 https://github.com/mozilla-mobile/firefox-ios/commit/4b11c55aa90d1b2b8f3250e7c0ade139219da8b9
+Version 3.5.0 synced on 2020-03-19 https://github.com/mozilla-mobile/firefox-ios/commit/1104a4fa58e43eb73eb8e02d3ec9b0505d830356
