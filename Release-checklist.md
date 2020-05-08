@@ -1,5 +1,0 @@
-- AppStore
-  - [ ] release notes
-  - [ ] new screenshots
-  - [ ] update app description
-- [ ] release blog post
