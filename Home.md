@@ -6,4 +6,4 @@ Nightly builds are created automatically on Cliqz office infrastructure for secu
 
 ## Last sync with Firefox
 
-Version 3.6.0 synced on 2020-05-06 https://github.com/mozilla-mobile/firefox-ios/commit/d398587e412fce64999694bd5319710da93326a4
+Version 3.7.0 synced on 2020-09-15 https://github.com/mozilla-mobile/firefox-ios/commit/95c6dc8f9aabdb3963dacc0905982418981764a3
